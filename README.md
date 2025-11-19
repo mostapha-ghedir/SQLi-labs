@@ -493,20 +493,4 @@ die("An error occurred. Please try again.");
 4. Push إلى branch (`git push origin feature/new-lab`)
 5. إنشاء Pull Request
 
----
-
-## 📝 الترخيص
-
-MIT License - مشروع تعليمي مفتوح المصدر
-
----
-
-## 📧 الاتصال
-
-- **البريد الإلكتروني:** your-email@university.dz
-- **GitHub:** github.com/your-username
-- **الموقع:** your-website.com
-
----
-
-**تم التطوير بـ ❤️ لأغراض البحث والتعليم**
+---**
